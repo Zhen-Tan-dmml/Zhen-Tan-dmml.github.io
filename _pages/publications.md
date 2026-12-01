@@ -30,6 +30,17 @@ Yifan Li, Zhixin Lai, Wentao Bao, **Zhen Tan**, Anh Dao, Kewei Sui, Jiayi Shen, 
 
 # Conference/Journal Papers (* indicates equal contributions)
 
+## 2027
+
+* MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents <br>
+Tianyu Hu, Weikai Lin, Weizhi Zhang, Zihan Chen, Yangming Shi, Jing Ma, **Zhen Tan**, Song Wang. <br>
+*Annual AAAI Conference on Artificial Intelligence (AAAI 2027).*
+
+* On Evaluating and Improving LLM-generated Scientific Concept Explanations <br>
+Bohan Jiang, Dawei Li, Chengshuai Zhao, **Zhen Tan**, Huan Liu. <br>
+*Annual AAAI Conference on Artificial Intelligence (AAAI 2027).*
+
+
 ## 2026
 
 * Probing to Refine: Reinforcement Distillation of LLM Reasoners via Explanatory Inversion. <br>
