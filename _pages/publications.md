@@ -31,12 +31,29 @@ Yifan Li, Zhixin Lai, Wentao Bao, **Zhen Tan**, Anh Dao, Kewei Sui, Jiayi Shen, 
 # Conference/Journal Papers (* indicates equal contributions)
 
 ## 2027
+* BeliefGraph-JEPA: Structured Latent World Models for Action-Conditioned Time Series. <br>
+Yue Li, Kangqi Ni, **Zhen Tan**, Tianlong Chen. <br>
+*International Conference on Learning Representations (ICLR 2027).*
 
-* MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents <br>
+* Rethinking Anti-distillation of Large Language Models: An Unlearnable Examples Perspective. <br>
+Chengshuai Zhao, Fan Zhang, Dawei Li, Bohan Jiang, Pingchuan Ma, Zhiyuan Yu, **Zhen Tan**, Huan Liu
+*International Conference on Learning Representations (ICLR 2027).*
+
+
+* Recovering Verifiable Process Credit in Reinforcement Learning for Code Generation. <br>
+Xinyu Zhao, **Zhen Tan**, Tianlong Chen. <br>
+*International Conference on Learning Representations (ICLR 2027).*
+
+* On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models. <br>
+Haochen Zhang, Jiaheng Guo, Zhen Xu, Zachary Plotkin, Nicholas Konz, **Zhen Tan**, Tianlong Chen. <br>
+*International Conference on Learning Representations (ICLR 2027).*
+
+
+* MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents. <br>
 Tianyu Hu, Weikai Lin, Weizhi Zhang, Zihan Chen, Yangming Shi, Jing Ma, **Zhen Tan**, Song Wang. <br>
 *Annual AAAI Conference on Artificial Intelligence (AAAI 2027).*
 
-* On Evaluating and Improving LLM-generated Scientific Concept Explanations <br>
+* On Evaluating and Improving LLM-generated Scientific Concept Explanations. <br>
 Bohan Jiang, Dawei Li, Chengshuai Zhao, **Zhen Tan**, Huan Liu. <br>
 *Annual AAAI Conference on Artificial Intelligence (AAAI 2027).*
 
