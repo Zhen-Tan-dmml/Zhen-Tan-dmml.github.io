@@ -36,7 +36,7 @@ Yue Li, Kangqi Ni, **Zhen Tan**, Tianlong Chen. <br>
 *International Conference on Learning Representations (ICLR 2027).*
 
 * Rethinking Anti-distillation of Large Language Models: An Unlearnable Examples Perspective. <br>
-Chengshuai Zhao, Fan Zhang, Dawei Li, Bohan Jiang, Pingchuan Ma, Zhiyuan Yu, **Zhen Tan**, Huan Liu
+Chengshuai Zhao, Fan Zhang, Dawei Li, Bohan Jiang, Pingchuan Ma, Zhiyuan Yu, **Zhen Tan**, Huan Liu. <br>
 *International Conference on Learning Representations (ICLR 2027).*
 
 
