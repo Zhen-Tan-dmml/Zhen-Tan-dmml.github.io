@@ -5,27 +5,25 @@ layout: compress
 {% include base_path %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js" data-theme="light">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body>
-
+  <body class="zt-body">
     {% include browser-upgrade.html %}
+    <a class="zt-skip" href="#main">Skip to content</a>
     {% include masthead.html %}
 
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
+    <div class="zt-page-wrap">
+      {{ content }}
     </div>
 
-    {% include scripts.html %}
+    <footer class="zt-footer-wrap" role="contentinfo">
+      {% include footer.html %}
+    </footer>
 
+    {% include scripts.html %}
   </body>
 </html>

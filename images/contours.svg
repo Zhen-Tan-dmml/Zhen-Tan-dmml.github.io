@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 540" fill="none" stroke="#bd795e" stroke-width=".85" preserveAspectRatio="none">
+  <defs>
+    <path id="curve" d="M-20 175C107 191 56 398 202 399S372 244 470 228 516 41 641 50 740 -17 820 -22"/>
+    <g id="ridge">
+      <use xlink:href="#curve"/>
+      <use xlink:href="#curve" y="8"/>
+      <use xlink:href="#curve" y="16"/>
+      <use xlink:href="#curve" y="24"/>
+    </g>
+    <g id="slope">
+      <use xlink:href="#ridge"/>
+      <use xlink:href="#ridge" y="32"/>
+      <use xlink:href="#ridge" y="64"/>
+      <use xlink:href="#ridge" y="96"/>
+    </g>
+  </defs>
+  <use xlink:href="#slope" y="-32"/>
+  <use xlink:href="#slope" y="96"/>
+</svg>

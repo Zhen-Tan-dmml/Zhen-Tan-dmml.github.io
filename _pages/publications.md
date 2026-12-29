@@ -1,36 +1,69 @@
 ---
+academic: true
+author_profile: false
 layout: archive
-title: "Preprints"
+title: "Publications"
 permalink: /publications/
-author_profile: true
 ---
 
-* Explaining the "Unexplainable" Large Language Models <br>
-Tutorial @ ICDM 2025
-**Zhen Tan**, Song Wang, Jing Ma, Tianlong Chen, Jundong Li, Huan Liu. <br>
-👉 **[Click to view the slides (Google Drive) with a request](https://drive.google.com/file/d/1hfoMRywXAVjE_JzxOuCtf8CfNGF2amaB/view?usp=sharing)**
+<p>Conference papers, journal articles, preprints, and tutorials. An asterisk (*) indicates equal contribution.</p>
 
+<div class="zt-pub-toolbar">
+  <div class="zt-pub-toolbar__top">
+    <div class="zt-search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="search" id="zt-pub-search" class="zt-search-input" placeholder="Search titles, authors, venues…" aria-label="Search publications">
+    </div>
+    <span class="zt-pub-count" id="zt-pub-count" role="status"></span>
+  </div>
+
+  <div class="zt-pub-toolbar__filters">
+    <div class="zt-filter-bar" role="group" aria-label="Filter publications">
+      <button type="button" class="zt-chip is-active" data-pub-filter="all">All Works</button>
+      <button type="button" class="zt-chip" data-pub-filter="highlights">Awards &amp; Orals</button>
+      <button type="button" class="zt-chip" data-pub-filter="first">First / Co-First</button>
+      <button type="button" class="zt-chip" data-pub-filter="preprints">Preprints &amp; Tutorials</button>
+    </div>
+
+    <nav class="zt-year-nav" aria-label="Jump to publication year">
+      <a href="#year-preprints" class="zt-year-pill">Preprints</a>
+      <a href="#year-2027" class="zt-year-pill">2027</a>
+      <a href="#year-2026" class="zt-year-pill">2026</a>
+      <a href="#year-2025" class="zt-year-pill">2025</a>
+      <a href="#year-2024" class="zt-year-pill">2024</a>
+      <a href="#year-2023" class="zt-year-pill">2023</a>
+      <a href="#year-2022" class="zt-year-pill">2022</a>
+    </nav>
+  </div>
+</div>
+
+<div id="zt-pub-empty" class="zt-empty-state" hidden>
+  No publications matched your current search or filter. Try clearing the search box or switching back to <strong>All Works</strong>.
+</div>
+
+<div id="zt-publications-root" markdown="1">
+
+## Preprints
+
+* Explaining the "Unexplainable" Large Language Models <br>
+Tutorial @ ICDM 2025 <br>
+**Zhen Tan**, Song Wang, Jing Ma, Tianlong Chen, Jundong Li, Huan Liu. <br>
+[Request tutorial slides (Google Drive)](https://drive.google.com/file/d/1hfoMRywXAVjE_JzxOuCtf8CfNGF2amaB/view?usp=sharing)
 
 * Intrinsic Barriers to Explaining Deep Foundation Models <br>
-**Zhen Tan**, Huan Liu. <br>
+**Zhen Tan**, Huan Liu.
 
 * Are We Merely Justifying Results ex Post Facto? Quantifying Explanatory Inversion in Post-Hoc Model Explanations <br>
-**Zhen Tan**, Song Wang, Yifan Li, Yu Kong, Jundong Li, Tianlong Chen, Huan Liu. <br>
-
-
+**Zhen Tan**, Song Wang, Yifan Li, Yu Kong, Jundong Li, Tianlong Chen, Huan Liu.
 
 * Visual Large Language Models for Generalized and Specialized Applications <br>
-Yifan Li, Zhixin Lai, Wentao Bao, **Zhen Tan**, Anh Dao, Kewei Sui, Jiayi Shen, Dong Liu, Huan Liu, Yu Kong. <br>
-
-
-
-
-
-
-
-# Conference/Journal Papers (* indicates equal contributions)
+Yifan Li, Zhixin Lai, Wentao Bao, **Zhen Tan**, Anh Dao, Kewei Sui, Jiayi Shen, Dong Liu, Huan Liu, Yu Kong.
 
 ## 2027
+
 * BeliefGraph-JEPA: Structured Latent World Models for Action-Conditioned Time Series. <br>
 Yue Li, Kangqi Ni, **Zhen Tan**, Tianlong Chen. <br>
 *International Conference on Learning Representations (ICLR 2027).*
@@ -38,7 +71,6 @@ Yue Li, Kangqi Ni, **Zhen Tan**, Tianlong Chen. <br>
 * Rethinking Anti-distillation of Large Language Models: An Unlearnable Examples Perspective. <br>
 Chengshuai Zhao, Fan Zhang, Dawei Li, Bohan Jiang, Pingchuan Ma, Zhiyuan Yu, **Zhen Tan**, Huan Liu. <br>
 *International Conference on Learning Representations (ICLR 2027).*
-
 
 * Recovering Verifiable Process Credit in Reinforcement Learning for Code Generation. <br>
 Xinyu Zhao, **Zhen Tan**, Tianlong Chen. <br>
@@ -48,7 +80,6 @@ Xinyu Zhao, **Zhen Tan**, Tianlong Chen. <br>
 Haochen Zhang, Jiaheng Guo, Zhen Xu, Zachary Plotkin, Nicholas Konz, **Zhen Tan**, Tianlong Chen. <br>
 *International Conference on Learning Representations (ICLR 2027).*
 
-
 * MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents. <br>
 Tianyu Hu, Weikai Lin, Weizhi Zhang, Zihan Chen, Yangming Shi, Jing Ma, **Zhen Tan**, Song Wang. <br>
 *Annual AAAI Conference on Artificial Intelligence (AAAI 2027).*
@@ -57,7 +88,6 @@ Tianyu Hu, Weikai Lin, Weizhi Zhang, Zihan Chen, Yangming Shi, Jing Ma, **Zhen T
 Bohan Jiang, Dawei Li, Chengshuai Zhao, **Zhen Tan**, Huan Liu. <br>
 *Annual AAAI Conference on Artificial Intelligence (AAAI 2027).*
 
-
 ## 2026
 
 * Probing to Refine: Reinforcement Distillation of LLM Reasoners via Explanatory Inversion. <br>
@@ -65,26 +95,24 @@ Bohan Jiang, Dawei Li, Chengshuai Zhao, **Zhen Tan**, Huan Liu. <br>
 *International Conference on Learning Representations (ICLR 2026).*
 
 * FairGen: Preference-Aligned Diffusion for Demographically Equitable Medical Image Synthesis. <br>
-Zhimin Li1\*, Ruichen Zhang\*, **Zhen Tan\***, Howard J Aizenstein, Jingtong Hu, Tianlong Chen. <br>
+Zhimin Li\*, Ruichen Zhang\*, **Zhen Tan\***, Howard J Aizenstein, Jingtong Hu, Tianlong Chen. <br>
 *Nature Partner Journals, Digital Medicine (npj Digital Medicine).*
 
 * Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs. <br>
 Ruichen Zhang\*, Mufan Qiu\*, **Zhen Tan\***, Mohan Zhang, Vincent Lu, Jie Peng, Kaidi Xu, Leandro Z Agudelo, Peter Qian, Tianlong Chen. <br>
 *Conference on Parsimony and Learning (CPAL 2026).*
+
 * ASSET: Acquisition-Sensitive Subspace Estimation for Test-Time Adaptation of Medical VLMs. <br>
 Mohan Zhang, **Zhen Tan**, Songyuan Sui, Tianlong Chen. <br>
 *Conference on Neural Information Processing Systems (NeurIPS 2026).*
-
 
 * Do More Modalities Always Help? A Geometric Perspective on Missing-Modality Robustness. <br>
 Songyuan Sui, **Zhen Tan**, Mohan Zhang, Rana Muhammad Shahroz Khan, Xia Hu, Tianlong Chen. <br>
 *Conference on Neural Information Processing Systems (NeurIPS 2026).*
 
-
 * Combating Catastrophic Forgetting in Continual Domain Adaptation via Knowledge Recasting. <br>
 Zijie Liu, **Zhen Tan**, Charles Fleming, Tianlong Chen. <br>
 *Conference on Neural Information Processing Systems (NeurIPS 2026).*
-
 
 * Guarding the Life Code: Preserving Membership Privacy in Genomic Foundation Models. <br>
 Xinyu Zhao, Jinhao Duan, **Zhen Tan**, Tianlong Chen. <br>
@@ -94,16 +122,13 @@ Xinyu Zhao, Jinhao Duan, **Zhen Tan**, Tianlong Chen. <br>
 Zijie Liu\*, Hongxuan Li\*, **Zhen Tan**, Jinhao Duan, Baixiang Huang, Zunpeng Liu, Kai Shu, Tianlong Chen. <br>
 *Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2026).*
 
-
 * TRUST: A Crowdsourcing Framework for Auditing Large Language Model Reasoning. <br>
 Morris Yu-Chao Huang, **Zhen Tan**, Mohan Zhang, Pingzhi Li, Zhuo Zhang, Tianlong Chen. <br>
 *Third Conference on Language Modeling (COLM 2026).*
 
-
 * Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey. <br>
 Huang, Wei-Chieh; Zhang, Weizhi; Liang, Yueqing; Bei, Yuanchen; Chen, Yankai; Feng, Tao; Pan, Xinyu; **Tan, Zhen**; et al. <br>
 *Transactions on Machine Learning Research (TMLR 2026).*
-
 
 * Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening. <br>
 Mohan Zhang, Yuqi Jia, **Zhen Tan**, Steven Jiang, Neil Zhenqiang Gong, Tianlong Chen, Dawn Song. <br>
@@ -130,13 +155,12 @@ Dawei Li, Yuguang Yao, **Zhen Tan**, Huan Liu, Ruocheng Guo. <br>
 *Annual Meeting of the Association for Computational Linguistics (ACL Findings 2026).*
 
 * The Adaptive Interrogator: Detecting Trojan LLMs in Multi-Agent Systems via Evolved Conversational Strategies. <br>
-Rana Muhammad Shahroz Khan\*, Ruichen Zhang\*, **Zhen Tan**, Charles Fleming, Tianlong Chen.
+Rana Muhammad Shahroz Khan\*, Ruichen Zhang\*, **Zhen Tan**, Charles Fleming, Tianlong Chen. <br>
 *Annual Meeting of the Association for Computational Linguistics (ACL Findings 2026).*
 
 * Metacognitive Self-Correction for Multi-Agent System via Prototype-Guided Next-Execution Reconstruction. <br>
 Xu Shen, Qi Zhang, Song Wang, **Zhen Tan**, Xinyu Zhao, Laura Yao, Vaishnav Tadiparthi, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari, Kwonjoon Lee, Tianlong Chen. <br>
 *Annual Meeting of the Association for Computational Linguistics (ACL Findings 2026).*
-
 
 * CellDuality: Unlocking Biological Reasoning in LLMs with Self-Supervised RLVR. <br>
 Yuhang Chen, **Zhen Tan**, Ruichen Zhang, Mufan Qiu, Tianlong Chen. <br>
@@ -162,11 +186,11 @@ Lijie Hu, Chenyang Ren, Huanyi Xie, Khouloud Saadi, Shu Yang, **Zhen Tan**, Jing
 Gengwei Zhang, Jie Peng, **Zhen Tan**, Mufan Qiu, Hossein Nourkhiz Mahjoub, Vaishnav Tadiparthi, Kwonjoon Lee, Yanyong Zhang, Tianlong Chen. <br>
 *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026).*
 
-* Model Editing as a Double-Edged Sword: Steering Agent Behavior Toward Beneficence or Harm <br>
+* Model Editing as a Double-Edged Sword: Steering Agent Behavior Toward Beneficence or Harm. <br>
 Baixiang Huang, **Zhen Tan**, Haoran Wang, Zijie Liu, Dawei Li, Ali Payani, Huan Liu, Tianlong Chen, Kai Shu. <br>
-*Annual AAAI Conference on Artificial Intelligence (AAAI 2026),  <span style="color:red">**Oral**</span>.*
+*Annual AAAI Conference on Artificial Intelligence (AAAI 2026), <span style="color:red">**Oral**</span>.*
 
-* OR-R1: Automating Modeling and Solving of Operations Research Optimization Problem via Test-Time Reinforcement Learning <br>
+* OR-R1: Automating Modeling and Solving of Operations Research Optimization Problem via Test-Time Reinforcement Learning. <br>
 Zezhen Ding, **Zhen Tan**, Jiheng Zhang, Tianlong Chen. <br>
 *Annual AAAI Conference on Artificial Intelligence (AAAI 2026).*
 
@@ -175,30 +199,30 @@ Bohan Jiang, Dawei Li, **Zhen Tan**, Xinyi Zhou, Ashwin Rao, Kristina Lerman, H.
 *International AAAI Conference on Web and Social Media (ICWSM 2026).*
 
 * A Survey of Scaling in Large Language Model Reasoning. <br>
-Zihan Chen, Song Wang, **Zhen Tan**, Xingbo Fu, Zhenyu Lei, Peng Wang, Huan Liu, Cong Shen, Jundong Li <br>
+Zihan Chen, Song Wang, **Zhen Tan**, Xingbo Fu, Zhenyu Lei, Peng Wang, Huan Liu, Cong Shen, Jundong Li. <br>
 *ACM SIGKDD Explorations, 2026.*
 
-
 ## 2025
+
 * In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents. <br>
 **Zhen Tan**, Jun Yan, I Hsu, Rujun Han, Zifeng Wang, Long T Le, Yiwen Song, Yanfei Chen, Hamid Palangi, George Lee, Anand Iyer, Tianlong Chen, Huan Liu, Chen-Yu Lee, Tomas Pfister. <br>
 *Annual Meeting of the Association for Computational Linguistics (ACL Main 2025). Reported by [<span style="color:red">**Google Cloud**</span>](https://cloud.google.com/blog/products/ai-machine-learning/vertex-ai-memory-bank-in-public-preview).*
 
-* Tuning-Free Accountable Intervention for LLM Deployment - A Metacognitive Approach. <br>
+* Tuning-Free Accountable Intervention for LLM Deployment: A Metacognitive Approach. <br>
 **Zhen Tan**, Jie Peng, Song Wang, Lijie Hu, Tianlong Chen, Huan Liu. <br>
-*Annual AAAI Conference on Artificial Intelligence (AAAI 2025),  <span style="color:red">**Oral**</span>.*
+*Annual AAAI Conference on Artificial Intelligence (AAAI 2025), <span style="color:red">**Oral**</span>.*
 
-* DLO: Dynamic Layer Operation for Efficient Vertical Scaling of LLMs <br>
-**Zhen Tan\***, Daize Dong\*, Xinyu Zhao, Jie Peng, Yu Cheng, Tianlong Chen.  <br>
+* DLO: Dynamic Layer Operation for Efficient Vertical Scaling of LLMs. <br>
+**Zhen Tan\***, Daize Dong\*, Xinyu Zhao, Jie Peng, Yu Cheng, Tianlong Chen. <br>
 *Workshop on Scalable Optimization for Efficient and Adaptive Foundation Models (SCOPE@ICLR 2025).*
 
-* MerRec: A Large-scale Multipurpose Mercari Dataset for Consumer-to-Consumer Recom-mendation Systems. <br>
-Lichi Li\*, Zainul Abi Din\*, **Zhen Tan\***, Sam London, Tianlong Chen, Ajay Daptardar.  <br>
+* MerRec: A Large-scale Multipurpose Mercari Dataset for Consumer-to-Consumer Recommendation Systems. <br>
+Lichi Li\*, Zainul Abi Din\*, **Zhen Tan\***, Sam London, Tianlong Chen, Ajay Daptardar. <br>
 *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2025).*
 
 * CAND: Cross-Domain Ambiguity Inference for Early Detecting Nuanced Illness Deterioration. <br>
-Lo Pang-Yun Ting, **Zhen Tan**, Hong-Pei Chen, Cheng-Te Li, Po-Lin Chen, Kun-Ta Chuang, Huan Liu.  <br>
-*Learning from Time Series for Health Workshop @ Conference on Neural Information Processing Systems (TS4H@NeurIPS 2025),  <span style="color:red">**Best Paper Award**</span>.*
+Lo Pang-Yun Ting, **Zhen Tan**, Hong-Pei Chen, Cheng-Te Li, Po-Lin Chen, Kun-Ta Chuang, Huan Liu. <br>
+*Learning from Time Series for Health Workshop @ Conference on Neural Information Processing Systems (TS4H@NeurIPS 2025), <span style="color:red">**Best Paper Award**</span>.*
 
 * Multi-Agent Debate for LLM Judges with Adaptive Stability Detection. <br>
 Tianyu Hu, **Zhen Tan**, Song Wang, Huaizhi Qu, Tianlong Chen. <br>
@@ -210,10 +234,10 @@ Huaizhi Qu, Inyoung Choi, **Zhen Tan**, Song Wang, Sukwon Yun, Qi Long, Faizan S
 
 * IndustryEQA: Pushing the Frontiers of Embodied Question Answering in Industrial Scenarios. <br>
 Yifan Li, Yuhang Chen, Anh Dao, Lichi Li, Zhongyi Cai, **Zhen Tan**, Tianlong Chen, Yu Kong. <br>
-*Conference on Neural Information Processing Systems (NeurIPS D&B 2025).*
+*Conference on Neural Information Processing Systems (NeurIPS D&amp;B 2025).*
 
 * GraphRCG: Self-Conditioned Graph Generation. <br>
-Song Wang, **Zhen Tan**, Xinyu Zhao, Tianlong Chen, Huan Liu and Jundong Li. <br>
+Song Wang, **Zhen Tan**, Xinyu Zhao, Tianlong Chen, Huan Liu, Jundong Li. <br>
 *Conference on Information and Knowledge Management (CIKM 2025).*
 
 * SMoA: Improving Multi-agent Large Language Models with Sparse Mixture-of-Agents. <br>
@@ -230,19 +254,18 @@ Rana M. S. Khan, **Zhen Tan**, Sukwon Yun, Charles Flemming, Tianlong Chen. <br>
 
 * BrainMAP: Learning Multiple Activation Pathways in Brain Network. <br>
 Song Wang\*, Zhenyu Lei\*, **Zhen Tan**, Jiaqi Ding, Xinyu Zhao, Yushun Dong, Guorong Wu, Tianlong Chen, Chen Chen, Aiying Zhang, Jundong Li. <br>
-*Annual AAAI Conference on Artificial Intelligence (AAAI 2025),  <span style="color:red">**Oral**</span>.*
-
+*Annual AAAI Conference on Artificial Intelligence (AAAI 2025), <span style="color:red">**Oral**</span>.*
 
 * EQA-RM: A Generative Embodied Reward Model with Test-time Scaling. <br>
 Yuhang Chen, **Zhen Tan**, Tianlong Chen. <br>
-*Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2025),  <span style="color:red">**Oral**</span>.*
+*Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2025), <span style="color:red">**Oral**</span>.*
 
 * Learning from Diverse Reasoning Paths with Routing and Collaboration. <br>
 Zhenyu Lei, **Zhen Tan**, Song Wang, Yaochen Zhu, Zihan Chen, Yushun Dong, Jundong Li. <br>
 *Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2025).*
 
 * Bit-Flip Error Resilience in LLMs: A Comprehensive Analysis and Defense Framework. <br>
-Yuhang Chen, **Zhen Tan**, AJAY KUMAR JAISWAL, Huaizhi Qu, Xinyu Zhao, Qi Lin, Yu Cheng, Andrew Kwong, Zhichao Cao, Tianlong Chen. <br>
+Yuhang Chen, **Zhen Tan**, Ajay Kumar Jaiswal, Huaizhi Qu, Xinyu Zhao, Qi Lin, Yu Cheng, Andrew Kwong, Zhichao Cao, Tianlong Chen. <br>
 *Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2025).*
 
 * AnyMAC: Cascading Flexible Multi-Agent Collaboration via Next-Agent Prediction. <br>
@@ -261,16 +284,13 @@ Song Wang, Zihan Chen, Peng Wang, Zhepei Wei, **Zhen Tan**, Yu Meng, Cong Shen, 
 Dawei Li, Bohan Jiang, Liangjie Huang, Alimohammad Beigi, Chengshuai Zhao, **Zhen Tan**, Amrita Bhattacharjee, Yuxuan Jiang, Canyu Chen, Tianhao Wu, Kai Shu, Lu Cheng, Huan Liu. <br>
 *Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2025).*
 
-
 * Generative Risk Minimization for Out-of-Distribution Generalization on Graphs. <br>
 Song Wang, **Zhen Tan**, Yaochen Zhu, Chuxu Zhang, Jundong Li. <br>
 *Transactions on Machine Learning Research (TMLR 2025).*
 
-
 * MAPLE: Many-Shot Adaptive Pseudo-Labeling In-Context Learning. <br>
 Zihan Chen\*, Song Wang\*, **Zhen Tan**, Jundong Li, Cong Shen. <br>
 *International Conference on Machine Learning (ICML 2025).*
-
 
 * Editable Concept Bottleneck Models. <br>
 Lijie Hu, Chenyang Ren, Zhengyu Hu, Hongbin Lin, Cheng-Long Wang, **Zhen Tan**, Weimin Lyu, Jingfeng Zhang, Hui Xiong, Di Wang. <br>
@@ -278,7 +298,7 @@ Lijie Hu, Chenyang Ren, Zhengyu Hu, Hongbin Lin, Cheng-Long Wang, **Zhen Tan**, 
 
 * CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models. <br>
 Song Wang, Peng Wang, Tong Zhou, Yushun Dong, **Zhen Tan**, Jundong Li. <br>
-*International Conference on Learning Representations (ICLR 2025),  <span style="color:red">**Spotlight**</span>.*
+*International Conference on Learning Representations (ICLR 2025), <span style="color:red">**Spotlight**</span>.*
 
 * Ontology-Aware RAG for Improved Question-Answering in Cybersecurity Education. <br>
 Chengshuai Zhao, Garima Agrawal, Tharindu Kumarage, **Zhen Tan**, Yuli Deng, Ying-Chih Chen, Huan Liu. <br>
@@ -288,25 +308,25 @@ Chengshuai Zhao, Garima Agrawal, Tharindu Kumarage, **Zhen Tan**, Yuli Deng, Yin
 Alimohammad Beigi, Bohan Jiang, Dawei Li, **Zhen Tan**, Pouya Shaeri, Tharindu Kumarage, Amrita Bhattacharjee, Huan Liu. <br>
 *IEEE International Conference on Big Data (IEEE BigData 2025).*
 
-* Automating Content Analysis with Multi-LLM Agents: Impacts of Agent Attributes and Human–AI Collaboration. <br>
+* Automating Content Analysis with Multi-LLM Agents: Impacts of Agent Attributes and Human-AI Collaboration. <br>
 Xinyan Zhao, Chengshuai Zhao, Chau-Wai Wong, **Zhen Tan**, Mengqi Zhan, Tianlong Chen. <br>
 *Annual International Communication Association Conference (ICA 2025).*
 
 * Knowledge-Driven Feature Selection and Engineering for Genotype Data with Large Language Models. <br>
 Joseph Lee\*, Shu Yang\*, Jae Young Baik, Xiaoxi Liu, **Zhen Tan**, Dawei Li, Zixuan Wen, Bojian Hou, Duy Duong-Tran, Tianlong Chen, Li Shen. <br>
-*America Medical Information Association Informatics Summit (AMIA-IS 2025), <span style="color:red">**Marco Ramoni Distinguished Paper Award**</span>.*
+*American Medical Informatics Association Informatics Summit (AMIA-IS 2025), <span style="color:red">**Marco Ramoni Distinguished Paper Award**</span>.*
 
 * Window Token Concatenation for Efficient Visual Large Language Models. <br>
 Yifan Li, Wentao Bao, Botao Ye, **Zhen Tan**, Tianlong Chen, Huan Liu, Yu Kong. <br>
 *Efficient Large Vision Models @ The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPRW 2025).*
 
-
 ## 2024
+
 * Large language models for data annotation: A survey. <br>
 **Zhen Tan\***, Dawei Li\*, Song Wang\*, Alimohammad Beigi, Bohan Jiang, Amrita Bhattacharjee, Mansooreh Karami, Jundong Li, Lu Cheng, Huan Liu. <br>
-*Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2024),  <span style="color:red">**Oral**</span>.*
+*Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2024), <span style="color:red">**Oral**</span>.*
 
-* *Glue pizza and eat rocks*--Exploiting Vulnerabilities in Retrieval-Augmented Generative Models. <br>
+* *Glue pizza and eat rocks*: Exploiting Vulnerabilities in Retrieval-Augmented Generative Models. <br>
 **Zhen Tan\***, Chengshuai Zhao\*, Raha Moraffah, Yifan Li, Song Wang, Jundong Li, Tianlong Chen, Huan Liu. <br>
 *Conference on Empirical Methods in Natural Language Processing (EMNLP Main 2024).*
 
@@ -314,7 +334,7 @@ Yifan Li, Wentao Bao, Botao Ye, **Zhen Tan**, Tianlong Chen, Huan Liu, Yu Kong. 
 **Zhen Tan**, Lu Cheng, Song Wang, Bo Yuan, Jundong Li, Huan Liu. <br>
 *Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD 2024), <span style="color:red">**Best Paper Award**</span>.*
 
-* Sparsity-guided holistic explanation for llms with interpretable inference-time intervention. <br>
+* Sparsity-guided holistic explanation for LLMs with interpretable inference-time intervention. <br>
 **Zhen Tan**, Tianlong Chen, Zhenyu Zhang, Huan Liu. <br>
 *Annual AAAI Conference on Artificial Intelligence (AAAI 2024).*
 
@@ -328,7 +348,7 @@ Dawei Li\*, **Zhen Tan\***, Huan Liu. <br>
 
 * DALK: Dynamic Co-Augmentation of LLMs and KG to answer Alzheimer's Disease Questions with Scientific Literature. <br>
 Dawei Li\*, Shu Yang\*, **Zhen Tan**, Jae Young Baik, Sunkwon Yun, Joseph Lee, Aaron Chacko, Bojian Hou, Duy Duong-Tran, Ying Ding, Huan Liu, Li Shen, Tianlong Chen. <br>
-*Conference on Empirical Methods in Natural Language Processing (EMNLP Finding 2024).*
+*Conference on Empirical Methods in Natural Language Processing (EMNLP Findings 2024).*
 
 * Contextualization distillation from large language model for knowledge graph completion. <br>
 Dawei Li, **Zhen Tan**, Tianlong Chen, Huan Liu. <br>
@@ -340,8 +360,7 @@ Bohan Jiang, **Zhen Tan**, Ayushi Nirmal, Huan Liu. <br>
 
 * BlueTempNet: A Temporal Multi-network Dataset of Social Interactions in Bluesky Social. <br>
 Ujun Jeong, Bohan Jiang, **Zhen Tan**, Russell Bernard, Huan Liu. <br>
-*IEEE Data Descriptions, 2024. Reported by the [<span style="color:red">**Science Magazine**</span>](https://www.science.org/content/article/old-twitter-scientific-community-finds-new-home-bluesky).*
-
+*IEEE Data Descriptions, 2024. Reported by [<span style="color:red">**Science Magazine**</span>](https://www.science.org/content/article/old-twitter-scientific-community-finds-new-home-bluesky).*
 
 * Facial Affective Behavior Analysis with Instruction Tuning. <br>
 Yifan Li, Anh Dao, Bao Wentao, **Zhen Tan**, Tianlong Chen, Huan Liu, Yu Kong. <br>
@@ -365,7 +384,7 @@ Chi-Yang Hsu, Kyle Cox, Jiawei Xu, **Zhen Tan**, Tianhua Zhai, Mengzhou Hu, Dext
 
 * Catching Chameleons: Detecting Evolving Disinformation Generated using Large Language Models. <br>
 Bohan Jiang, Chengshuai Zhao, **Zhen Tan**, Huan Liu. <br>
-*IEEE International Conference on Cognitive Machine Intelligence (CogMI 2024),  <span style="color:red">**Best Student Paper Award**</span>.*
+*IEEE International Conference on Cognitive Machine Intelligence (CogMI 2024), <span style="color:red">**Best Student Paper Award**</span>.*
 
 * CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models. <br>
 Song Wang, Peng Wang, Tong Zhou, Yushun Dong, **Zhen Tan**, Jundong Li. <br>
@@ -378,15 +397,15 @@ Awais Naeem, Tianhao Li, Huang-Ru Liao, Jiawei Xu, Aby Mammen Mathew, Zehao Zhu,
 ## 2023
 
 * Virtual Node Tuning for Few-shot Node Classification. <br>
-**Zhen Tan**, Guo Ruocheng, Kaize Ding, Liu Huan. <br>
+**Zhen Tan**, Ruocheng Guo, Kaize Ding, Huan Liu. <br>
 *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2023).*
 
 * Contrastive meta-learning for few-shot node classification. <br>
-Song Wang\*, **Zhen Tan\***, Huan Liu, Jundong Li <br>
+Song Wang\*, **Zhen Tan\***, Huan Liu, Jundong Li. <br>
 *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2023).*
 
 * Noise-Robust Fine-Tuning of Pretrained Language Models via External Guidance. <br>
-Song Wang, **Tan Zhen**, Ruocheng Guo, Jundong Li. <br>
+Song Wang, **Zhen Tan**, Ruocheng Guo, Jundong Li. <br>
 *Conference on Empirical Methods in Natural Language Processing (EMNLP 2023).*
 
 * Inductive Linear Probing for Few-Shot Node Classification. <br>
@@ -405,6 +424,6 @@ Hirthik Mathavan, **Zhen Tan**, Nivedh Mudiam, Huan Liu. <br>
 
 * Graph few-shot class-incremental learning. <br>
 **Zhen Tan**, Kaize Ding, Ruocheng Guo, Huan Liu. <br>
-*ACM international Conference on Web Search and Data Mining (WSDM 2022).*
+*ACM International Conference on Web Search and Data Mining (WSDM 2022).*
 
-
+</div>

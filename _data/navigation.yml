@@ -1,28 +1,16 @@
-# main links links
+# Main navigation links
 main:
-  
+  - title: "About"
+    url: /
+
+  - title: "Research"
+    url: /#research
+
   - title: "Publications"
     url: /publications/
-    # url: https://scholar.google.es/citations?user=xxxxxxxx=en
 
   - title: "Biography"
     url: /biography/
 
   - title: "CV"
     url: /cv/
-    # url: /notfound/
-  
-  # - title: "Portfolio"
-  #   url: /portfolio/
-
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-
-  # - title: "Talks"
-  #   url: /talks/    
-
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Guide"
-  #   url: /markdown/
