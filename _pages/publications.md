@@ -6,7 +6,7 @@ title: "Publications"
 permalink: /publications/
 ---
 
-<p>Conference papers, journal articles, preprints, and tutorials. An asterisk (*) indicates equal contribution.</p>
+<p>Conference papers, journal articles, and tutorials. An asterisk (*) indicates equal contribution.</p>
 
 <div class="zt-pub-toolbar">
   <div class="zt-pub-toolbar__top">
@@ -25,11 +25,9 @@ permalink: /publications/
       <button type="button" class="zt-chip is-active" data-pub-filter="all">All Works</button>
       <button type="button" class="zt-chip" data-pub-filter="highlights">Awards &amp; Orals</button>
       <button type="button" class="zt-chip" data-pub-filter="first">First / Co-First</button>
-      <button type="button" class="zt-chip" data-pub-filter="preprints">Preprints &amp; Tutorials</button>
     </div>
 
     <nav class="zt-year-nav" aria-label="Jump to publication year">
-      <a href="#year-preprints" class="zt-year-pill">Preprints</a>
       <a href="#year-2027" class="zt-year-pill">2027</a>
       <a href="#year-2026" class="zt-year-pill">2026</a>
       <a href="#year-2025" class="zt-year-pill">2025</a>
@@ -45,22 +43,6 @@ permalink: /publications/
 </div>
 
 <div id="zt-publications-root" markdown="1">
-
-## Preprints
-
-* Explaining the "Unexplainable" Large Language Models <br>
-Tutorial @ ICDM 2025 <br>
-**Zhen Tan**, Song Wang, Jing Ma, Tianlong Chen, Jundong Li, Huan Liu. <br>
-[Request tutorial slides (Google Drive)](https://drive.google.com/file/d/1hfoMRywXAVjE_JzxOuCtf8CfNGF2amaB/view?usp=sharing)
-
-* Intrinsic Barriers to Explaining Deep Foundation Models <br>
-**Zhen Tan**, Huan Liu.
-
-* Are We Merely Justifying Results ex Post Facto? Quantifying Explanatory Inversion in Post-Hoc Model Explanations <br>
-**Zhen Tan**, Song Wang, Yifan Li, Yu Kong, Jundong Li, Tianlong Chen, Huan Liu.
-
-* Visual Large Language Models for Generalized and Specialized Applications <br>
-Yifan Li, Zhixin Lai, Wentao Bao, **Zhen Tan**, Anh Dao, Kewei Sui, Jiayi Shen, Dong Liu, Huan Liu, Yu Kong.
 
 ## 2027
 
@@ -319,6 +301,11 @@ Joseph Lee\*, Shu Yang\*, Jae Young Baik, Xiaoxi Liu, **Zhen Tan**, Dawei Li, Zi
 * Window Token Concatenation for Efficient Visual Large Language Models. <br>
 Yifan Li, Wentao Bao, Botao Ye, **Zhen Tan**, Tianlong Chen, Huan Liu, Yu Kong. <br>
 *Efficient Large Vision Models @ The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPRW 2025).*
+
+* Explaining the "Unexplainable" Large Language Models <br>
+Tutorial @ ICDM 2025 <br>
+**Zhen Tan**, Song Wang, Jing Ma, Tianlong Chen, Jundong Li, Huan Liu. <br>
+[Request tutorial slides (Google Drive)](https://drive.google.com/file/d/1hfoMRywXAVjE_JzxOuCtf8CfNGF2amaB/view?usp=sharing)
 
 ## 2024
 

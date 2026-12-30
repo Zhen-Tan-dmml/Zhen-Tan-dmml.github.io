@@ -198,7 +198,7 @@
   }
 
   function extractShortVenue(venueText, yearLabel) {
-    if (!venueText) return yearLabel === "Preprints" ? "Preprint" : "";
+    if (!venueText) return "";
     var tutMatch = venueText.match(/Tutorial\s*@\s*[A-Za-z]+\s*\d{4}/i);
     if (tutMatch) return tutMatch[0].trim();
     var parenMatches = venueText.match(/\(([^)]+)\)/g);
@@ -213,7 +213,7 @@
     if (/USENIX Security/i.test(venueText)) return "USENIX Security " + (yearLabel || "");
     if (/SIGKDD Explorations/i.test(venueText)) return "SIGKDD Explorations " + (yearLabel || "");
     if (/IEEE Data Descriptions/i.test(venueText)) return "IEEE Data Descriptions";
-    return yearLabel === "Preprints" ? "Preprint" : "";
+    return "";
   }
 
   function initPublications() {
@@ -221,7 +221,7 @@
     if (!root) return;
 
     var cards = [];
-    var currentYear = "Preprints";
+    var currentYear = "";
     var children = Array.prototype.slice.call(root.children);
 
     children.forEach(function (el) {
@@ -267,10 +267,7 @@
           var badgesHTML = "";
 
           if (shortVenue) {
-            var pillCls = ulYear === "Preprints" && shortVenue === "Preprint"
-              ? "zt-venue-pill zt-venue-pill--preprint"
-              : "zt-venue-pill";
-            badgesHTML += '<span class="' + pillCls + '">' + shortVenue + "</span>";
+            badgesHTML += '<span class="zt-venue-pill">' + shortVenue + "</span>";
           }
 
           if (isAward) {
@@ -309,8 +306,7 @@
             el: li,
             searchText: plainAll.toLowerCase(),
             isHighlight: isAward || isOral || isSpotlight,
-            isFirst: isFirst,
-            isPreprint: ulYear === "Preprints"
+            isFirst: isFirst
           });
         });
       }
@@ -344,8 +340,7 @@
         var matchesTab =
           activeFilter === "all" ||
           (activeFilter === "highlights" && c.isHighlight) ||
-          (activeFilter === "first" && c.isFirst) ||
-          (activeFilter === "preprints" && c.isPreprint);
+          (activeFilter === "first" && c.isFirst);
 
         if (matchesQuery && matchesTab) {
           c.el.classList.remove("is-hidden");
@@ -359,7 +354,7 @@
         var count = group.list.querySelectorAll("li:not(.is-hidden)").length;
         group.heading.hidden = group.list.hidden = count === 0;
         if (group.link) group.link.hidden = count === 0;
-        group.counter.textContent = count + (count === 1 ? " paper" : " papers");
+        group.counter.textContent = count + (count === 1 ? " work" : " works");
       });
 
       if (countEl) {
