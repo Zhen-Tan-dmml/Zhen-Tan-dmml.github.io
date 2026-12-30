@@ -65,6 +65,8 @@ body.zt-body {
 .zt-section-head > a { font-size: 15px; font-weight: 550; }
 
 /* Navigation */
+.zt-move-notice { padding: 10px 5vw; text-align: center; background: var(--wash); font-size: 15px; }
+.zt-move-notice a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .zt-skip { position: fixed; left: 16px; top: -100px; z-index: 20; background: var(--paper); padding: 12px; }
 .zt-skip:focus { top: 12px; }
 .zt-header { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--rule); background: var(--paper); }

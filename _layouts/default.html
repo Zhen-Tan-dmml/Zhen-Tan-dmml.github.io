@@ -14,6 +14,13 @@ layout: compress
   <body class="zt-body">
     {% include browser-upgrade.html %}
     <a class="zt-skip" href="#main">Skip to content</a>
+    {% if site.successor_url %}
+      <aside class="zt-move-notice" aria-label="Website address change">
+        This site is no longer updated. Please visit
+        <a href="{{ site.successor_url }}{% if page.url == '/404.html' %}/{% else %}{{ page.url }}{% endif %}">{{ site.successor_url | remove: "https://" }}</a>
+        for the latest information.
+      </aside>
+    {% endif %}
     {% include masthead.html %}
 
     <div class="zt-page-wrap">
