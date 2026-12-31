@@ -1,39 +1,30 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy"
+academic: true
+author_profile: false
 ---
 
-{% include base_path %}
-{% include toc %}
+## Website visits
 
-## Privacy Policy
+On zhen-tan-dmml.github.io, this archived site stores a random identifier in your browser to estimate how many distinct browsers visit. A new visit begins after 30 minutes without a page load. Clearing site data or switching browsers can count you again.
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+At the start of a visit, your browser asks [GeoJS](https://www.geojs.io/privacy/) to estimate your city and state or region from your IP address. GeoJS receives your IP address and the site’s domain. The request omits cookies, the random identifier and the page address. Your browser saves the last page load time to avoid repeating the lookup during the visit.
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+Your browser sends the identifier, browser time zone and any estimated country, region and city names to a counter hosted on ChatGPT Sites. The counter stores a hash of the identifier, the first known country, the last page load time and a visit count. A separate tally counts visits by approximate area. If a city or region is unavailable, the tally may use a matching time zone in countries with several zones. VPNs, mobile networks and device settings can affect these estimates.
 
-### Log Files
+Only the site owner can see the detailed totals. The area tallies contain no browser identifiers or timestamps. The counter database does not store IP addresses, names, precise locations, browsing histories or referring pages.
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+Visits to this archive are counted separately from visits to [the current website](https://zhentan-ai.github.io/). They appear only in the owner’s private report and do not affect the public visitor map. Each address has its own browser identifier and opt-out setting.
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+## Your choices
 
-All of this information is not linked to anything that is personally identifiable.
+The counter and GeoJS lookup respect Global Privacy Control and Do Not Track. You can also turn off counting for this browser below. This removes the local visitor identifier and last page load time and prevents future counting and location lookups while the preference is saved. Past counts remain. Clearing site data also clears your preference. The light or dark theme preference is saved separately.
 
-### Cookies and Web Beacons
+<button type="button" class="zt-btn" id="visit-preference" hidden>Stop counting this browser</button>
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](http://disqus.com) the next time you leave a comment.
+## Hosting
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+[GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) hosts this site and logs IP addresses for security. The counter’s hosting providers also process network requests. External sites linked here have their own privacy policies.
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
-
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+For questions, [email {{ site.author.name }}](mailto:{{ site.author.email }}).

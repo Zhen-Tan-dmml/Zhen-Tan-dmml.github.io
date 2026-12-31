@@ -72,12 +72,10 @@ social:
   links: # An array of links to social media profiles
 
 
-# Analytics
+# Count only visits to the archive. The public map belongs to the current site.
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          :
-
+  provider: custom
+  endpoint: "https://zhentan-visits.thrivingluck33.chatgpt.site"
 
 # Site Author
 author:
